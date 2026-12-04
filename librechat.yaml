@@ -109,7 +109,7 @@ interface:
   #   - mcp
 
 registration:
-  socialLogins: ['github', 'google']
+  socialLogins: ['github', 'google', 'openid', 'apple', 'saml']
 
 # Source-aware content filters are disabled when omitted. This policy is
 # base-config-only and cannot be changed through database overrides.
