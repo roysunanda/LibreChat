@@ -1,0 +1,5 @@
+services:
+  client:
+    ports: [] # Remove host port mappings such as 80:80
+    expose:
+      - "80" # Keep NGINX reachable inside the Docker network
