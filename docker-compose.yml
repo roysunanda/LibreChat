@@ -4,7 +4,7 @@ services:
     #   context: .
     #   dockerfile: Dockerfile.multi
     #   target: api-build
-    image: registry.librechat.ai/librechat-ai/librechat-dev-api:latest
+    image: registry.librechat.ai/librechat-ai/librechat-api:latest
     container_name: LibreChat-API
     expose:
       - "3080"
